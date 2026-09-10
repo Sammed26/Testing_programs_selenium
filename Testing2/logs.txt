@@ -1,0 +1,5 @@
+DEBUG - debug method
+INFO - info method
+WARN - warn method
+ERROR - error method
+FATAL - fatal method
