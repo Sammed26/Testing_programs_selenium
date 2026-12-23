@@ -1,0 +1,5 @@
+debugging the code
+info here
+warn - here something is wrong but not cause any issue to project
+error can be possible here
+fatal can cause shut down of our application

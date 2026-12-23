@@ -12,7 +12,7 @@ public class ActionDemo {
 
 	public static void main(String args[]) throws InterruptedException
 	{
-		System.setProperty("webdriver.chrome.driver", "C:\\Users\\91942\\Downloads\\chromedriver-win64 (3)\\chromedriver-win64\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "C:\\\\Users\\\\91942\\\\Downloads\\\\chromedriver-win64 (5)\\\\chromedriver-win64/chromedriver.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://vinothqaacademy.com/mouse-event/");
 		Thread.sleep(6000);
@@ -54,7 +54,7 @@ public class ActionDemo {
 		
 		// clickAndHold(webelement)
 		ac.clickAndHold(driver.findElement(By.id("handle_max")))
-			.moveByOffset(500, 0)
+			.moveByOffset(200, 0)
 			.release()
 			.perform();
 		

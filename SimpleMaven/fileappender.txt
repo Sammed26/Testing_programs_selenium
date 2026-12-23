@@ -1,0 +1,5 @@
+DEBUG - debugging the code
+INFO - info here
+WARN - warn - here something is wrong but not cause any issue to project
+ERROR - error can be possible here
+FATAL - fatal can cause shut down of our application

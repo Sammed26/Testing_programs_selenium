@@ -1,3 +1,5 @@
-GitRepositoriesView.GitDirectories=C\:\\Users\\91942\\git\\testing_selenium\\.git;S\:\\java_eclipse\\Demo_Test\\.git;
-GitRepositoriesView.GitDirectories.relative=C\:\\Users\\91942\\git\\testing_selenium\\.git;Demo_Test\\.git;
+GitRepositoriesView.GitDirectories=C\:\\Users\\91942\\git\\testing_selenium\\.git;S\:\\java_eclipse\\.git;S\:\\java_eclipse\\TB37\\.git;C\:\\Users\\91942\\git\\repository\\.git;S\:\\java_eclipse\\Demo_Test\\.git;
+GitRepositoriesView.GitDirectories.relative=C\:\\Users\\91942\\git\\testing_selenium\\.git;.git;TB37\\.git;C\:\\Users\\91942\\git\\repository\\.git;Demo_Test\\.git;
+RepositorySearchDialogSearchPath=C\:\\Users\\91942\\git
+core_autoIgnoreDerivedResources=false
 eclipse.preferences.version=1

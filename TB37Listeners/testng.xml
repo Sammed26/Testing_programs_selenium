@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<!--
+	<listeners>
+		<listener class-name="com.demo.SuiteListen"></listener>
+		<listener class-name="com.demo.TestListen"></listener>
+	</listeners>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.demo.LoginTest"/>
+    </classes>
+  </test> 
+  
+  
+  -->
+  
+  
+  <test name="login test1">
+  
+  	<parameter name="username" value="sam123"></parameter>
+  	<parameter name="password" value="123456" />
+  	<classes>
+  		<class name="parameterization.LoginTest" />
+  	</classes>
+  	
+  </test>
+  
+  <test name="login test2">
+  
+  	<parameter name="username" value="hello123"></parameter>
+  	<parameter name="password" value="32165" />
+  	<classes>
+  		<class name="parameterization.LoginTest" />
+  	</classes>
+  	
+  </test>
+  
+  
+</suite> <!-- Suite -->

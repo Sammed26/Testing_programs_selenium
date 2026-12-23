@@ -1,0 +1,10 @@
+DEBUG - debugging the code
+INFO - info here
+WARN - warn - something is wrong but not causes project shutdown
+ERROR - error can be possible here
+FATAL - fatal can cause project shutdown
+DEBUG - debugging the code
+INFO - info here
+WARN - warn - something is wrong but not causes project shutdown
+ERROR - error can be possible here
+FATAL - fatal can cause project shutdown

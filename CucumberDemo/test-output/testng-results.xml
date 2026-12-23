@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-04T11:32:07 IST" name="CucumberSuite" finished-at="2026-12-04T11:32:10 IST" duration-ms="2333">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:stepdefs.Runner@3c46e67a]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-12-04T11:32:07 IST" name="CucumberTest" finished-at="2026-12-04T11:32:10 IST" duration-ms="2333">
+      <class name="stepdefs.Runner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:stepdefs.Runner@3c46e67a]" started-at="2026-12-04T11:32:07 IST" name="setUpClass" finished-at="2026-12-04T11:32:08 IST" duration-ms="414" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@23202c31]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:stepdefs.Runner@3c46e67a]" started-at="2026-12-04T11:32:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-04T11:32:09 IST" duration-ms="1308" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login Check"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Demo Web Shop Login"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[session not created: This version of ChromeDriver only supports Chrome version 156
+Current browser version is 158.0.8127.37 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'SAMMED', ip: '192.168.124.1', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2'
+Driver info: driver.version: ChromeDriver
+remote stacktrace: Symbols not available. Dumping unresolved backtrace:
+(No symbol) [0x7ff6144f2e35]
+(No symbol) [0x7ff614401dc0]
+(No symbol) [0x7ff614282d03]
+(No symbol) [0x7ff614a8d1f7]
+(No symbol) [0x7ff61429ae7e]
+(No symbol) [0x7ff614297a95]
+(No symbol) [0x7ff614a8804d]
+(No symbol) [0x7ff614ab65fa]
+(No symbol) [0x7ff614ab6236]
+(No symbol) [0x7ff61429bae9]
+(No symbol) [0x7ff61429ce13]
+(No symbol) [0x7ff6149863c1]
+(No symbol) [0x7ff6149a987b]
+(No symbol) [0x7ff61499e240]
+(No symbol) [0x7ff61461b4ee]
+(No symbol) [0x7ff614410985]
+(No symbol) [0x7ff61440b9e4]
+(No symbol) [0x7ff61440bb74]
+(No symbol) [0x7ff6143f4bfc]
+(No symbol) [0x7ffd8976dda7]
+(No symbol) [0x7ffd8ad99c6c]
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: session not created: This version of ChromeDriver only supports Chrome version 156
+Current browser version is 158.0.8127.37 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'SAMMED', ip: '192.168.124.1', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2'
+Driver info: driver.version: ChromeDriver
+remote stacktrace: Symbols not available. Dumping unresolved backtrace:
+(No symbol) [0x7ff6144f2e35]
+(No symbol) [0x7ff614401dc0]
+(No symbol) [0x7ff614282d03]
+(No symbol) [0x7ff614a8d1f7]
+(No symbol) [0x7ff61429ae7e]
+(No symbol) [0x7ff614297a95]
+(No symbol) [0x7ff614a8804d]
+(No symbol) [0x7ff614ab65fa]
+(No symbol) [0x7ff614ab6236]
+(No symbol) [0x7ff61429bae9]
+(No symbol) [0x7ff61429ce13]
+(No symbol) [0x7ff6149863c1]
+(No symbol) [0x7ff6149a987b]
+(No symbol) [0x7ff61499e240]
+(No symbol) [0x7ff61461b4ee]
+(No symbol) [0x7ff614410985]
+(No symbol) [0x7ff61440b9e4]
+(No symbol) [0x7ff61440bb74]
+(No symbol) [0x7ff6143f4bfc]
+(No symbol) [0x7ffd8976dda7]
+(No symbol) [0x7ffd8ad99c6c]
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+at org.openqa.selenium.remote.W3CHandshakeResponse.lambda$errorHandler$0(W3CHandshakeResponse.java:62)
+at org.openqa.selenium.remote.HandshakeResponse.lambda$getResponseFunction$0(HandshakeResponse.java:30)
+at org.openqa.selenium.remote.ProtocolHandshake.lambda$createSession$0(ProtocolHandshake.java:126)
+at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+at java.base/java.util.Spliterators$ArraySpliterator.tryAdvance(Spliterators.java:1016)
+at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+at java.base/java.util.stream.FindOps$FindOp.evaluateSequential(FindOps.java:150)
+at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+at java.base/java.util.stream.ReferencePipeline.findFirst(ReferencePipeline.java:647)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:128)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:74)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:136)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:213)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:131)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:181)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:168)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:123)
+at stepdefs.LoginStepDef.openBrowser(LoginStepDef.java:21)
+at ✽.Open Browser and navigate to login page(file:///S:/java_eclipse/CucumberDemo/src/test/resources/features/login.feature:5)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:stepdefs.Runner@3c46e67a]" started-at="2026-12-04T11:32:09 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-04T11:32:10 IST" duration-ms="541" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login Check"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Demo Web Shop Login"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[session not created: This version of ChromeDriver only supports Chrome version 156
+Current browser version is 158.0.8127.37 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'SAMMED', ip: '192.168.124.1', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2'
+Driver info: driver.version: ChromeDriver
+remote stacktrace: Symbols not available. Dumping unresolved backtrace:
+(No symbol) [0x7ff6144f2e35]
+(No symbol) [0x7ff614401dc0]
+(No symbol) [0x7ff614282d03]
+(No symbol) [0x7ff614a8d1f7]
+(No symbol) [0x7ff61429ae7e]
+(No symbol) [0x7ff614297a95]
+(No symbol) [0x7ff614a8804d]
+(No symbol) [0x7ff614ab65fa]
+(No symbol) [0x7ff614ab6236]
+(No symbol) [0x7ff61429bae9]
+(No symbol) [0x7ff61429ce13]
+(No symbol) [0x7ff6149863c1]
+(No symbol) [0x7ff6149a987b]
+(No symbol) [0x7ff61499e240]
+(No symbol) [0x7ff61461b4ee]
+(No symbol) [0x7ff614410985]
+(No symbol) [0x7ff61440b9e4]
+(No symbol) [0x7ff61440bb74]
+(No symbol) [0x7ff6143f4bfc]
+(No symbol) [0x7ffd8976dda7]
+(No symbol) [0x7ffd8ad99c6c]
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: session not created: This version of ChromeDriver only supports Chrome version 156
+Current browser version is 158.0.8127.37 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'SAMMED', ip: '192.168.124.1', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2'
+Driver info: driver.version: ChromeDriver
+remote stacktrace: Symbols not available. Dumping unresolved backtrace:
+(No symbol) [0x7ff6144f2e35]
+(No symbol) [0x7ff614401dc0]
+(No symbol) [0x7ff614282d03]
+(No symbol) [0x7ff614a8d1f7]
+(No symbol) [0x7ff61429ae7e]
+(No symbol) [0x7ff614297a95]
+(No symbol) [0x7ff614a8804d]
+(No symbol) [0x7ff614ab65fa]
+(No symbol) [0x7ff614ab6236]
+(No symbol) [0x7ff61429bae9]
+(No symbol) [0x7ff61429ce13]
+(No symbol) [0x7ff6149863c1]
+(No symbol) [0x7ff6149a987b]
+(No symbol) [0x7ff61499e240]
+(No symbol) [0x7ff61461b4ee]
+(No symbol) [0x7ff614410985]
+(No symbol) [0x7ff61440b9e4]
+(No symbol) [0x7ff61440bb74]
+(No symbol) [0x7ff6143f4bfc]
+(No symbol) [0x7ffd8976dda7]
+(No symbol) [0x7ffd8ad99c6c]
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+at org.openqa.selenium.remote.W3CHandshakeResponse.lambda$errorHandler$0(W3CHandshakeResponse.java:62)
+at org.openqa.selenium.remote.HandshakeResponse.lambda$getResponseFunction$0(HandshakeResponse.java:30)
+at org.openqa.selenium.remote.ProtocolHandshake.lambda$createSession$0(ProtocolHandshake.java:126)
+at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+at java.base/java.util.Spliterators$ArraySpliterator.tryAdvance(Spliterators.java:1016)
+at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+at java.base/java.util.stream.FindOps$FindOp.evaluateSequential(FindOps.java:150)
+at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+at java.base/java.util.stream.ReferencePipeline.findFirst(ReferencePipeline.java:647)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:128)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:74)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:136)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:213)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:131)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:181)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:168)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:123)
+at stepdefs.LoginStepDef.openBrowser(LoginStepDef.java:21)
+at ✽.Open Browser and navigate to login page(file:///S:/java_eclipse/CucumberDemo/src/test/resources/features/login.feature:5)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:stepdefs.Runner@3c46e67a]" started-at="2026-12-04T11:32:10 IST" name="tearDownClass" finished-at="2026-12-04T11:32:10 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- stepdefs.Runner -->
+    </test> <!-- CucumberTest -->
+  </suite> <!-- CucumberSuite -->
+</testng-results>

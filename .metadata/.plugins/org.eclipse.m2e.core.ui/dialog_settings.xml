@@ -2,6 +2,12 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="S:\java_eclipse\TB_38\src\com\POM_Theory.java"/>
+			<item value="S:\java_eclipse\AutomationApiTestingRestAssured\src\test\java\com\RestAssuredMethods.java"/>
+			<item value="S:\java_eclipse\Spring_BootCrud\src\main\java\com\cjc\web\crud\controller\HomeController.java"/>
+			<item value="S:\java_eclipse\AutoIT_TB37\src\com\AutoIT_Demo.java"/>
+			<item value="S:\java_eclipse\TB37b\src\com\WebDriverMethods.java"/>
+			<item value="S:\java_eclipse\LoginDataProvider\src\LoginDemo.java"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -43,11 +49,33 @@
 	</section>
 	<section name="MavenProjectWizardArtifactPage">
 		<list key="groupId">
+			<item value="com.dws"/>
+			<item value="pom_without_page_factory"/>
+			<item value="com.api"/>
+			<item value="com.testing"/>
 			<item value="com"/>
+			<item value="com.cjc"/>
+			<item value="com.firstmavenproject"/>
 		</list>
 		<list key="name">
+			<item value="POM with page factory TB38"/>
+			<item value="pom without page factory"/>
+			<item value="TB_38_maven_project"/>
+			<item value="Automation API Testring using Rest Assured"/>
+			<item value="cucumber_demo"/>
+			<item value="POM_With_Page_Factory"/>
+			<item value="FirstMavenProject"/>
 		</list>
 		<list key="artifactId">
+			<item value="POM_With_Page_Factory_TB38"/>
+			<item value="POM_Without_Page_Factory"/>
+			<item value="APIRestAssured"/>
+			<item value="TB_38_maven"/>
+			<item value="AutomationApiTestingRestAssured"/>
+			<item value="TB37_parallel_execution"/>
+			<item value="CucumberDemo"/>
+			<item value="POM_With_Page_Factory"/>
+			<item value="FIrstMavenProject"/>
 			<item value="SimpleMaven"/>
 		</list>
 		<list key="projectNameTemplate">
